@@ -1,0 +1,13 @@
+release/main.o
+release/mainwindow.o
+release/dbuse.o
+release/faulttable.o
+release/ShowFaultTable.o
+release/ChangeFaultTable.o
+release/PossibilityDelegate.o
+release/moc_mainwindow.o
+release/moc_dbuse.o
+release/moc_faulttable.o
+release/moc_ShowFaultTable.o
+release/moc_ChangeFaultTable.o
+release/moc_PossibilityDelegate.o
